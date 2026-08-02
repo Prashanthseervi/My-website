@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Friendship Day ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+overflow-x:hidden;
+background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#ffd1ff,#c2e9fb);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+color:white;
+text-align:center;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+h1{
+font-size:65px;
+font-family:'Great Vibes',cursive;
+animation:fade 2s;
+}
+
+.subtitle{
+margin-top:15px;
+font-size:22px;
+max-width:700px;
+line-height:1.8;
+animation:fade 3s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.names{
+margin-top:30px;
+font-size:32px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.card{
+width:90%;
+max-width:850px;
+margin:60px auto;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+padding:40px;
+border-radius:30px;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.card h2{
+font-size:38px;
+margin-bottom:20px;
+}
+
+.card p{
+font-size:20px;
+line-height:1.9;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:25px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.06);
+}
+
+.footer{
+margin:70px 20px;
+font-size:20px;
+}
+
+button{
+margin-top:35px;
+padding:15px 40px;
+border:none;
+border-radius:40px;
+font-size:18px;
+background:white;
+color:#ff4081;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:fixed;
+bottom:-50px;
+font-size:24px;
+animation:float 8s linear infinite;
+opacity:.8;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>Happy Friendship Day ❤️</h1>
+
+<p class="subtitle">
+Some people become friends...
+Some become family...
+And then there are people like you two—
+who make every ordinary day unforgettable.
+</p>
+
+<div class="names">
+✨ Mithli & Riddhu ✨
+</div>
+
+<button onclick="showMessage()">
+Open My Heart 💌
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>To My Bestest Friends 💕</h2>
+
+<p>
+Thank you for every laugh,
+every silly conversation,
+every late-night chat,
+every inside joke,
+and every memory we'll keep forever.
+
+Life changes,
+people come and go,
+but I truly hope
+our friendship stays exactly the way it is—
+crazy, beautiful and forever.
+
+No matter where life takes us,
+I'll always be grateful
+that I got friends like
+<b>Mithli</b> and <b>Riddhu</b>.
+
+Happy Friendship Day ❤️
+</p>
+
+<div class="gallery">
+
+<img src="photo1.jpg">
+
+<img src="photo2.jpg">
+
+<img src="photo3.jpg">
+
+</div>
+
+</div>
+
+<div class="footer">
+Made with ❤️ by your best friend<br>
+Forever Together ♾️
+</div>
+
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function showMessage(){
+
+alert("Happy Friendship Day ❤️\n\nMithli & Riddhu,\nThank you for making life brighter, happier and unforgettable. Here's to countless more memories together! 💖");
+
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML=["❤️","💖","✨","💗","💕"][Math.floor(Math.random()*5)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(20+Math.random()*30)+"px";
+
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
